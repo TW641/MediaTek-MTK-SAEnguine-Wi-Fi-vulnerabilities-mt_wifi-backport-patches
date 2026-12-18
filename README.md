@@ -87,7 +87,7 @@ Download the matching bundle from **[Releases](https://github.com/TW641/MediaTek
 # Example shown for hanwckf (for Yuzhii0718, swap TAG & ARCHIVE accordingly)
 TAG="v7.6.7.2-hanwckf-k5.4.284-07a9d298"
 ARCHIVE="mt_wifi-7.6.7.2-hanwckf-patches-7673.tar.gz"
-BASE_URL="[https://github.com/TW641/MediaTek-MTK-SAEnguine-Wi-Fi-vulnerabilities-mt_wifi-backport-patches/releases/download/$](https://github.com/TW641/MediaTek-MTK-SAEnguine-Wi-Fi-vulnerabilities-mt_wifi-backport-patches/releases/download/$){TAG}"
+BASE_URL="https://github.com/TW641/MediaTek-MTK-SAEnguine-Wi-Fi-vulnerabilities-mt_wifi-backport-patches/releases/download/${TAG}"
 
 # 1. Point mt_wifi & warp Makefiles to the 7.6.7.2 tarballs (retaining the 7673 Kconfig shell)
 sed -i 's/mt79xx_20250408-705eb4.tar.xz/mt79xx_20231229-4012a0.tar.xz/g' package/mtk/drivers/mt_wifi/Makefile
@@ -126,7 +126,7 @@ rm -f "/tmp/${ARCHIVE}" /tmp/sha256sum.txt
 
 ### Rebuilding Bundles via GitHub Actions
 
-Run [`.github/workflows/build-mt_wifi-7.6.7.2-patch-bundles.yml`](https://www.google.com/search?q=.github/workflows/build-mt_wifi-7.6.7.2-patch-bundles.yml) manually (`workflow_dispatch`):
+Run [`.github/workflows/build-mt_wifi-7.6.7.2-patch-bundles.yml`](.github/workflows/build-mt_wifi-7.6.7.2-patch-bundles.yml) manually (`workflow_dispatch`):
 
 * **`target`**: `all`, `hanwckf`, `yuzhii0718`, or `chasey-dev`
 * **`ref_mode`**: `pinned` (exact verified baseline commits above) or `latest` (current upstream branch HEAD)
