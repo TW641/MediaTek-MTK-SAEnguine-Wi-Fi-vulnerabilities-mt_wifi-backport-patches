@@ -110,7 +110,7 @@ rm -f "/tmp/${ARCHIVE}" /tmp/sha256sum.txt
 ```bash
 TAG="v7.6.7.2-chasey-dev-k6.12.118-6b6cb497"
 ARCHIVE="mt_wifi-7.6.7.2-chasey-dev-patches-7672.tar.gz"
-BASE_URL="[https://github.com/TW641/MediaTek-MTK-SAEnguine-Wi-Fi-vulnerabilities-mt_wifi-backport-patches/releases/download/$](https://github.com/TW641/MediaTek-MTK-SAEnguine-Wi-Fi-vulnerabilities-mt_wifi-backport-patches/releases/download/$){TAG}"
+BASE_URL="https://github.com/TW641/MediaTek-MTK-SAEnguine-Wi-Fi-vulnerabilities-mt_wifi-backport-patches/releases/download/${TAG}"
 
 curl -fsSL "${BASE_URL}/sha256sum.txt" -o /tmp/sha256sum.txt
 curl -fsSL "${BASE_URL}/${ARCHIVE}" -o "/tmp/${ARCHIVE}"
@@ -126,7 +126,7 @@ rm -f "/tmp/${ARCHIVE}" /tmp/sha256sum.txt
 
 ### Rebuilding Bundles via GitHub Actions
 
-Run [`.github/workflows/build-mt_wifi-7.6.7.2-patch-bundles.yml`](.github/workflows/build-mt_wifi-7.6.7.2-patch-bundles.yml) manually (`workflow_dispatch`):
+Run [`https://github.com/TW641/MediaTek-MTK-SAEnguine-Wi-Fi-vulnerabilities-mt_wifi-backport-patches/blob/main/.github/workflows/build-mt_wifi-7.6.7.2-patch-bundles.yml`](https://github.com/TW641/MediaTek-MTK-SAEnguine-Wi-Fi-vulnerabilities-mt_wifi-backport-patches/blob/main/.github/workflows/build-mt_wifi-7.6.7.2-patch-bundles.yml) manually (`workflow_dispatch`):
 
 * **`target`**: `all`, `hanwckf`, `yuzhii0718`, or `chasey-dev`
 * **`ref_mode`**: `pinned` (exact verified baseline commits above) or `latest` (current upstream branch HEAD)
