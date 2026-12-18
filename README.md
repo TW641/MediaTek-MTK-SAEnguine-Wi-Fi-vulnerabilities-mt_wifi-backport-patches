@@ -1,4 +1,4 @@
-# [MediaTek MT798x `mt_wifi` SAEnguine Wi-Fi Vulnerabilities — Modular Backport Patch Bundles (`v7.6.7.2` / `v7.6.7.3`)](https://TW641.github.io/MediaTek-MTK-SAEnguine-Wi-Fi-vulnerabilities-mt_wifi-backport-patches/)
+# [MediaTek MT798x `mt_wifi` SAEnguine Wi-Fi Vulnerabilities — Modular Backport Patch Bundles (`v7.6.7.2` / `v7.6.7.3`)](https://tw641.github.io/MediaTek-MTK-SAEnguine-Wi-Fi-vulnerabilities-mt_wifi-backport-patches/)
 
 > [!IMPORTANT]
 > **商務與技術合作洽談（僅限研發與商務合作）：** 如果您有樣機寄送、樣機實測、外部研發、開發協作、開箱測試、深入評測、業務合作、商業合作或夥伴關係等相關需求，可透過我於 GitHub 公開之 Email 聯絡我（組織：[https://github.com/TW641](https://github.com/TW641)｜個人：[https://github.com/TWShiyuLiou1997](https://github.com/TWShiyuLiou1997)）。
