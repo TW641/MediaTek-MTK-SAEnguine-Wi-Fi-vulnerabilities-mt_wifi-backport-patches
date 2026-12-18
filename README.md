@@ -1,19 +1,17 @@
-> [!IMPORTANT]
-> **商務與技術合作洽談（僅限研發與商務合作）**
-> 如果您有樣機寄送、樣機實測、外部研發、開發協作、開箱測試、深入評測、業務合作、商業合作或夥伴關係等相關需求，可透過我於 GitHub 公開之 Email 聯絡我（組織：[https://github.com/TW641](https://github.com/TW641)｜個人：[https://github.com/TWShiyuLiou1997](https://github.com/TWShiyuLiou1997)）。
->
-> **Business & Technical Collaboration Inquiries (R&D & Commercial Only)**
-> If you have needs related to hardware sample shipping, prototype benchmarking, external R&D, development collaboration, unboxing tests, in-depth technical reviews, business or commercial cooperation, or strategic partnerships, please reach out via the public email listed on my GitHub profiles (Organization: [https://github.com/TW641](https://github.com/TW641) | Personal: [https://github.com/TWShiyuLiou1997](https://github.com/TWShiyuLiou1997)).
-
 # [MediaTek MT798x `mt_wifi` SAEnguine Wi-Fi Vulnerabilities — Modular Backport Patch Bundles (`v7.6.7.2` / `v7.6.7.3`)](https://tw641.github.io/)
 
-**[English](#why-this-repository-exists)** | **[Vendor Impact (GL.iNet v4.11.5)](#real-world-vendor-impact-and-timeline-glinet-v4115)** | **[繁體中文完整說明](#繁體中文完整說明)** | **[Companion Automated Firmware Builder (GL-MT6000 / Flint 2)](https://github.com/TW641/GL.iNet-GL-MT6000-Flint-2-xiaomi-ax3000t-immortalwrt-hanwckf-firmware-build)**
+> [!IMPORTANT]
+> **商務與技術合作洽談（僅限研發與商務合作）：** 如果您有樣機寄送、樣機實測、外部研發、開發協作、開箱測試、深入評測、業務合作、商業合作或夥伴關係等相關需求，可透過我於 GitHub 公開之 Email 聯絡我（組織：[https://github.com/TW641](https://github.com/TW641)｜個人：[https://github.com/TWShiyuLiou1997](https://github.com/TWShiyuLiou1997)）。
+>
+> **Business & Technical Collaboration Inquiries (R&D & Commercial Only):** If you have needs related to hardware sample shipping, hands-on sample testing, external R&D, development collaboration, unboxing tests, in-depth technical reviews, business or commercial cooperation, or strategic partnerships, please reach out via the public email listed on my GitHub profiles (Organization: [https://github.com/TW641](https://github.com/TW641) | Personal: [https://github.com/TWShiyuLiou1997](https://github.com/TWShiyuLiou1997)).
+
+**[English](#why-this-repository-exists)** | **[Vendor Impact (GL.iNet v4.11.5)](#real-world-vendor-impact-and-timeline)** | **[繁體中文完整說明](#繁體中文完整說明)** | **[Companion Automated Firmware Builder (GL-MT6000 / Flint 2)](https://github.com/TW641/GL.iNet-GL-MT6000-Flint-2-xiaomi-ax3000t-immortalwrt-hanwckf-firmware-build)**
 
 > **Patch-only, CI-verified, 0-fuzz / 0-offset modular security patch bundles** addressing the **SAEnguine MediaTek Wi-Fi vulnerabilities** (plus Fortify memory safety, RRM `snprintf` read overflow, QoS frame validation, and header-translated RX port-security fixes) across **3 major ImmortalWrt/OpenWrt MT798x trees** and **Linux Kernels 5.4 & 6.12**.
 
 ---
 
-## Real-World Vendor Impact and Timeline (GL.iNet `v4.11.5`)
+## Real-World Vendor Impact and Timeline
 
 Beyond open-source community builds, the verified `mt_wifi` SAEnguine backport patches and engineering analysis from this effort directly supported rapid production firmware remediation by **GL.iNet**:
 
