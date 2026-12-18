@@ -1,0 +1,18 @@
+lang: "en"
+title: "MediaTek MT798x mt_wifi SAEnguine Wi-Fi Vulnerabilities — Modular Backport Patch Bundles (v7.6.7.2 / v7.6.7.3)"
+title_suffix: "TW641 Open-Source Security Backports"
+description: "CI-verified, 0-fuzz / 0-offset modular SAEnguine security backport patch bundles for MediaTek MT798x closed-source mt_wifi (Linux 5.4 & 6.12), supporting hanwckf, Yuzhii0718 & chasey-dev trees."
+meta_description: "Verified 0-fuzz / 0-offset modular SAEnguine Wi-Fi security backport patches for MediaTek MT798x closed-source mt_wifi v7.6.7.2 & v7.6.7.3 across Linux 5.4 & 6.12 (hanwckf, Yuzhii0718, chasey-dev). Shared with GL.iNet R&D on 2026-12-17, followed by official GL-MT6000 v4.11.5 fix on 2026-12-18."
+keywords: "MediaTek, MT798x, MT7986, MT7981, mt_wifi, SAEnguine, Wi-Fi Auth Bypass, CVE, security backport, v7.6.7.2, v7.6.7.3, GL.iNet, GL-MT6000, Flint 2, v4.11.5, ImmortalWrt, OpenWrt, hanwckf, Yuzhii0718, chasey-dev, TW641"
+software_name: "MediaTek MT798x mt_wifi SAEnguine Modular Backport Patch Bundles"
+operating_system: "ImmortalWrt / OpenWrt (Linux 5.4 & 6.12, MediaTek MT798x)"
+github_btn_title: "View verified SAEnguine mt_wifi backport patch bundles on GitHub"
+url: "https://tw641.github.io"
+baseurl: "/MediaTek-MTK-SAEnguine-Wi-Fi-vulnerabilities-mt_wifi-backport-patches"
+github_url: "https://github.com/TW641/MediaTek-MTK-SAEnguine-Wi-Fi-vulnerabilities-mt_wifi-backport-patches"
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+  auto_ids: true
